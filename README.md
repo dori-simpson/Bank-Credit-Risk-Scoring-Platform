@@ -1,4 +1,4 @@
-
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://bank-credit-risk-scoring-platform-q6qfmtiugjzbby4qfnehsw.streamlit.app/)
 This repository houses the core data science pipeline and analytical modeling framework designed to quantify retail credit risk. The system processes complex consumer credit portfolios to model individual default liabilities, converting mathematical probability values into actionable, auditable risk tiers and underwriting decisions.
 
 ---
